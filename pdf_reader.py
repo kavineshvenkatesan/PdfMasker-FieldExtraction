@@ -1,11 +1,14 @@
 import io
 import logging
+import os
 
 import pymupdf
 import pytesseract
 from PIL import Image
 
-pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+# On Windows, point to Tesseract. On the Linux server it is found automatically.
+if os.name == "nt":
+    pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 log = logging.getLogger(__name__)
 DPI = 300
 
