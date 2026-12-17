@@ -7,7 +7,7 @@
 4. Create a .env file containing GEMINI_API_KEY=your_key
 
 ## Run
-.\.venv\Scripts\python.exe -m streamlit run app.py
+-- .\.venv\Scripts\python.exe -m streamlit run app.py
 
 ## Limitations
 - OCR can miss handwriting or poor-quality scans, so check the output.
