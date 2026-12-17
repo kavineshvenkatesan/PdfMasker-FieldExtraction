@@ -8,7 +8,8 @@ from masker import mask_pdf
 logging.basicConfig(filename="app.log", level=logging.INFO,
                     format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
-st.title("AI PDF Masking and Extraction")
+st.set_page_config(page_title="KAVINESH AI PDF Masking and Extraction")
+st.title("KAVINESH AI PDF Masking and Extraction")
 operation = st.radio("Choose operation", ["Mask PDF", "Extract PDF Fields"])
 uploaded = st.file_uploader("Upload a PDF", type="pdf")
 instruction = st.text_area(
